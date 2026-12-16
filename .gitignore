@@ -1,0 +1,10 @@
+# Variáveis de ambiente e segredos
+.env
+*.key
+*.pem
+*.pub
+id_ed25519*
+colab_ollama*
+
+# Configs locais com IPs reais
+vscode/config.yaml

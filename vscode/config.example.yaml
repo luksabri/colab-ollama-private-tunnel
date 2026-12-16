@@ -1,0 +1,12 @@
+name: Main Config
+version: 1.0.0
+schema: v1
+models:
+  - name: Qwen 2.5 Coder 14B (Colab L4)
+    provider: ollama
+    model: qwen2.5-coder:14b
+    apiBase: http://<VPS_PRIVATE_IP>:11434
+    roles:
+      - chat
+      - edit
+      - apply
